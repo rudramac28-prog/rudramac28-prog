@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=F59E0B&center=true&vCenter=true&width=640&lines=Signal-based+outbound+that+books+meetings;Cheapest-first+enrichment+waterfalls;AI+agents+for+research+and+writing;Python+%C2%B7+SQL+%C2%B7+n8n+%C2%B7+Claude+API" alt="Signal-based outbound · enrichment waterfalls · AI agents" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=F59E0B&center=true&vCenter=true&width=640&lines=Signal-based+outbound+that+books+meetings;Waterfall+enrichment%3A+emails%2C+mobiles+and+more;AI+agents+for+research+and+writing;Python+%C2%B7+SQL+%C2%B7+n8n+%C2%B7+Claude+API" alt="Signal-based outbound · enrichment waterfalls · AI agents" />
 </p>
 
 <p align="center">
@@ -18,14 +18,14 @@ GTM Engineer in Jaipur, India. I build the systems behind outbound: account list
 ### What I've built at work
 <sub>Code is private; numbers are real.</sub>
 
-- **Enrichment waterfall** across 10+ data providers: 84% hit rate at about $0.007 per email
+- **Enrichment waterfall** across 10+ data providers for work emails, mobile numbers, LinkedIn profiles and company data: 84% email hit rate at about $0.007 per email
 - **Signal pipelines** for funding, hiring, job changes, events, competitor reviews and social engagement: 64,126 engagers sourced for $4.84
 - **Multi-agent writing pipeline** on the Claude API with CTA A/B tests, plus a dashboard that attributes 731 meetings to their source lists
 - **Outbound for 12 B2B companies** in the US and India: 80 qualified meetings
 
 ### Open source
 
-- **waterfall-enrich** (in progress): find work emails cheapest first, stop at the first verified hit, never pass your budget
+- **waterfall-enrich** (in progress): cheapest-first contact enrichment (work emails now, mobile numbers next); stops at the first verified hit and never passes your budget
 - [**llm-council**](https://github.com/rudramac28-prog/llm-council): several LLM agents answer, rubric judges score them, every decision goes to an audit log
 
 ### Stack
@@ -35,6 +35,21 @@ GTM Engineer in Jaipur, India. I build the systems behind outbound: account list
 </p>
 
 <p align="center"><b>Plus:</b> n8n · Make · Zapier · HubSpot · Apollo · Instantly · Claude and OpenAI APIs · LangChain</p>
+
+### GitHub
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rudramac28-prog&show_icons=true&include_all_commits=true&bg_color=0d1117&title_color=F59E0B&icon_color=F59E0B&text_color=c9d1d9&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=rudramac28-prog&layout=compact&bg_color=0d1117&title_color=F59E0B&icon_color=F59E0B&text_color=c9d1d9&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rudramac28-prog/rudramac28-prog/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rudramac28-prog/rudramac28-prog/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/rudramac28-prog/rudramac28-prog/output/github-snake-dark.svg" />
+  </picture>
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:374151,100:111827&height=90&section=footer" alt="" />
