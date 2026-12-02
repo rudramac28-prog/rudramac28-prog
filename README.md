@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/rudraavtarsinghrathore/"><img src="https://img.shields.io/badge/LinkedIn-Rudra-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=F59E0B" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/Open%20to-remote%20%7C%20relocation-0A0A0A?style=for-the-badge" alt="Open to remote or relocation" />
+  <a href="https://www.loom.com/share/e70c31e3245f45cf821e51801ec24361"><img src="https://img.shields.io/badge/Watch-3--min%20walkthrough-0A0A0A?style=for-the-badge&logo=loom&logoColor=F59E0B" alt="Watch my 3-minute walkthrough" /></a>
 </p>
 
 ### About
@@ -16,7 +17,7 @@
 GTM Engineer in Jaipur, India. I build the systems behind outbound: account lists, enrichment, buying signals, sequencing, and the reporting that shows what turned into pipeline.
 
 ### What I've built at work
-<sub>Code is private; numbers are real.</sub>
+<sub>Code is private; numbers are real. [Watch a 3-minute walkthrough](https://www.loom.com/share/e70c31e3245f45cf821e51801ec24361) on demo data.</sub>
 
 - **Enrichment waterfall** across 10+ data providers for work emails, mobile numbers, LinkedIn profiles and company data: 84% email hit rate at about $0.007 per email
 - **Signal pipelines** for funding, hiring, job changes, events, competitor reviews and social engagement: 64,126 engagers sourced for $4.84
