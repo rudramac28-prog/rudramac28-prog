@@ -28,6 +28,10 @@ GTM Engineer in Jaipur, India. I build the systems behind outbound: account list
 
 - **waterfall-enrich** (in progress): cheapest-first contact enrichment (work emails now, mobile numbers next); stops at the first verified hit and never passes your budget
 - [**llm-council**](https://github.com/rudramac28-prog/llm-council): several LLM agents answer, rubric judges score them, every decision goes to an audit log
+- [**competitor-tracker**](https://github.com/rudramac28-prog/competitor-tracker): checks competitor pricing pages every day and logs what changed ([live page](https://rudramac28-prog.github.io/competitor-tracker/))
+- [**industry-news-brief**](https://github.com/rudramac28-prog/industry-news-brief): turns sales and AI news feeds into a short weekday front page ([live page](https://rudramac28-prog.github.io/industry-news-brief/))
+- [**meeting-follow-ups**](https://github.com/rudramac28-prog/meeting-follow-ups): turns meeting notes into tasks and an email per person, all in the browser ([try it](https://rudramac28-prog.github.io/meeting-follow-ups/))
+- [**weekly-kpi**](https://github.com/rudramac28-prog/weekly-kpi): a one-page weekly scorecard that reads two CSV files ([demo with sample data](https://rudramac28-prog.github.io/weekly-kpi/))
 
 ### Stack
 
@@ -38,11 +42,6 @@ GTM Engineer in Jaipur, India. I build the systems behind outbound: account list
 <p align="center"><b>Plus:</b> n8n · Make · Zapier · HubSpot · Apollo · Instantly · Claude and OpenAI APIs · LangChain</p>
 
 ### GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rudramac28-prog&show_icons=true&include_all_commits=true&bg_color=0d1117&title_color=F59E0B&icon_color=F59E0B&text_color=c9d1d9&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=rudramac28-prog&layout=compact&bg_color=0d1117&title_color=F59E0B&icon_color=F59E0B&text_color=c9d1d9&hide_border=true" alt="Top languages" />
-</p>
 
 <p align="center">
   <picture>
