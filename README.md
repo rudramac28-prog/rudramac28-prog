@@ -26,7 +26,7 @@ GTM Engineer in Jaipur, India. I build the systems behind outbound: account list
 
 ### Open source
 
-- **waterfall-enrich** (in progress): cheapest-first contact enrichment (work emails now, mobile numbers next); stops at the first verified hit and never passes your budget
+- [**waterfall-enrich**](https://github.com/rudramac28-prog/waterfall-enrich): cheapest-first contact enrichment (work emails now, mobile numbers next); stops at the first verified hit and never passes your budget ([demo with made-up data](https://rudramac28-prog.github.io/waterfall-enrich/))
 - [**llm-council**](https://github.com/rudramac28-prog/llm-council): several LLM agents answer, rubric judges score them, every decision goes to an audit log
 - [**competitor-tracker**](https://github.com/rudramac28-prog/competitor-tracker): checks competitor pricing pages every day and logs what changed ([live page](https://rudramac28-prog.github.io/competitor-tracker/))
 - [**industry-news-brief**](https://github.com/rudramac28-prog/industry-news-brief): turns sales and AI news feeds into a short weekday front page ([live page](https://rudramac28-prog.github.io/industry-news-brief/))
